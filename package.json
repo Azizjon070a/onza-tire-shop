@@ -1,0 +1,10 @@
+{
+  "name": "khb-trading-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ONZA tire distribution website with Telegram order notifications",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}

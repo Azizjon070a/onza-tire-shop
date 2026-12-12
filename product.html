@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONZA</title>
+<meta name="description" content="ONZA — shinalar katalogi.">
+<meta name="theme-color" content="#0f6b3f">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="ONZA">
+<meta property="og:image" content="images/og-image.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json" id="ld">{}</script>
+</head>
+<body>
+<a class="skip" href="#product" data-i="skip">Asosiy qismga oʻtish</a>
+
+<header class="hdr light" id="hdr">
+  <div class="top"><div class="tin"><span class="tcity">ONZA · <span data-i="top_city">Samarqand · Butun Oʻzbekiston boʻylab yetkazib berish</span></span><div class="tlinks" data-contacts="top"><a class="tphone" href="tel:+998888911110">+998 88 891 11 10</a></div></div></div>
+  <div class="in">
+    <a class="logo" href="index.html" aria-label="ONZA">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#17945a" stroke-width="6" stroke-dasharray="3.2 2.1"/><circle cx="20" cy="20" r="9.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>
+      <span><b>ONZA</b><small data-i="logo_sub">SHINALAR</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#about" data-i="nav_about">Biz haqimizda</a>
+      <a href="index.html#brands" data-i="nav_brands">Brendlar</a>
+      <a href="index.html#onza" data-i="nav_onza">ONZA</a>
+      <a href="index.html#catalog" data-i="nav_catalog">Katalog</a>
+      <a href="index.html#sizes" data-i="nav_sizes">Oʻlchamlar</a>
+      <a href="index.html#delivery" data-i="nav_delivery">Yetkazib berish</a>
+      <a href="index.html#contact" data-i="nav_contact">Aloqa</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-l="uz" aria-pressed="true">UZ</button><button type="button" data-l="ru" aria-pressed="false">RU</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" data-i-aria="menu" aria-label="Menyu"><svg class="i" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Mobile">
+    <a href="index.html#about" data-i="nav_about">Biz haqimizda</a>
+    <a href="index.html#brands" data-i="nav_brands">Brendlar</a>
+    <a href="index.html#onza" data-i="nav_onza">ONZA</a>
+    <a href="index.html#catalog" data-i="nav_catalog">Katalog</a>
+    <a href="index.html#sizes" data-i="nav_sizes">Oʻlchamlar</a>
+    <a href="index.html#delivery" data-i="nav_delivery">Yetkazib berish</a>
+    <a href="index.html#contact" data-i="nav_contact">Aloqa</a>
+  </nav>
+</header>
+
+<main id="product"></main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="index.html" aria-label="ONZA"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#17945a" stroke-width="6" stroke-dasharray="3.2 2.1"/><circle cx="20" cy="20" r="9.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg><span><b>ONZA</b><small data-i="logo_sub">SHINALAR</small></span></a>
+        <p data-i="foot_text"></p>
+      </div>
+      <div><h4 data-i="foot_nav">Boʻlimlar</h4><ul><li><a href="index.html#about" data-i="nav_about"></a></li><li><a href="index.html#catalog" data-i="nav_catalog"></a></li><li><a href="index.html#sizes" data-i="nav_sizes"></a></li><li><a href="index.html#delivery" data-i="nav_delivery"></a></li><li><a href="index.html#contact" data-i="nav_contact"></a></li></ul></div>
+      <div><h4 data-i="foot_brands">Brendlar</h4><ul data-brandlist></ul></div>
+      <div><h4 data-i="foot_contact">Aloqa</h4><ul data-contacts="list"></ul></div>
+    </div>
+    <div class="fbot"><span>© <span id="yr">2026</span> ONZA. <span data-i="foot_rights"></span></span></div>
+  </div>
+</footer>
+<div class="float" data-contacts="float"></div>
+
+<script src="data/site.js"></script>
+<script src="data/products.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/product.js"></script>
+</body>
+</html>
